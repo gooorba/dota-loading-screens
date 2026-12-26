@@ -1,0 +1,20 @@
+{
+  "_comment": "Manual title/tag overrides and extra event/hero keyword mappings. Edit freely and re-run build_archive.py --skip-packs --skip-upload to update site/manifest.json without re-uploading.",
+  "title_overrides": {},
+  "tag_overrides": {},
+  "extra_tags": {},
+  "event_aliases": {
+    "aghs": "aghs_labyrinth",
+    "aghanim": "aghs_labyrinth",
+    "crownfall": "crownfall",
+    "dac": "dac",
+    "dark_carnival": "dark_carnival",
+    "diretide": "diretide",
+    "frostivus": "frostivus",
+    "international": "the_international",
+    "new_bloom": "new_bloom",
+    "year_beast": "new_bloom",
+    "wraith_night": "wraith_night",
+    "battle_pass": "battle_pass"
+  }
+}

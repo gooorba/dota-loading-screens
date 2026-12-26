@@ -1,0 +1,15 @@
+# Raw/exported wallpapers & generated packs (hosted via GitHub Releases)
+1440p/
+4k/
+packs/
+*.zip
+*.tmp
+
+# Generated WebP thumbnails (reproducible via scripts/build_archive.py)
+site/thumbs/
+
+# Python / env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
